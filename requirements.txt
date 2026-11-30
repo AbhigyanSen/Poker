@@ -1,0 +1,5 @@
+flask>=3.0
+requests>=2.31
+numpy>=1.26
+scikit-learn>=1.4   # only needed for the learning bot
+pytest>=8           # only needed to run tests
