@@ -1,0 +1,41 @@
+# Python
+
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+
+.venv/
+venv/
+env/
+
+# IDE
+
+.vscode/
+.idea/
+
+# Test files
+
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local configuration
+
+.env
+.env.*
+
+# Runtime logs and private game observations
+
+logs/
+datasets/
+
+# Generated card templates
+
+assets/card_templates/*.png
+
+# Operating system files
+
+.DS_Store
+Thumbs.db

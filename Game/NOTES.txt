@@ -1,0 +1,136 @@
+# Phase 1 — File structure
+
+Poker/
+│
+├── assets/
+│   ├── __init__.py
+│   └── cards/
+│       ├── __init__.py
+│       ├── generate_cards.py
+│       ├── AS.svg
+│       ├── KS.svg
+│       ├── ...                     # 52 generated playing cards
+│       ├── back.svg
+│       └── empty.svg
+│
+├── engine/
+│   ├── __init__.py
+│   ├── enums.py
+│   ├── card.py
+│   ├── deck.py
+│   ├── player.py
+│   ├── table.py
+│   ├── game_state.py
+│   ├── hand_evaluator.py
+│   ├── pot_manager.py
+│   ├── betting.py
+│   └── game_engine.py
+│
+└── frontend/
+    ├── __init__.py
+    ├── components.py
+    ├── game_page.py
+    └── lobby.py
+
+
+To Generate the Cards execute: python -m assets.cards.generate_cards
+
+
+
+poker_game/
+│
+├── main.py                         # Completed
+├── config.py                       # Completed
+├── requirements.txt                # Completed
+├── README.md                       # Pending
+├── .gitignore                      # Pending
+│
+├── assets/                         # Phase 1 completed
+│   ├── __init__.py
+│   └── cards/
+│       ├── __init__.py
+│       ├── generate_cards.py
+│       └── *.svg
+│
+├── engine/                         # Phase 1 completed
+│   ├── __init__.py
+│   ├── card.py
+│   ├── deck.py
+│   ├── player.py
+│   ├── table.py
+│   ├── game_state.py
+│   ├── game_engine.py
+│   ├── betting.py
+│   ├── hand_evaluator.py
+│   ├── pot_manager.py
+│   └── enums.py
+│
+├── frontend/                       # Phase 1 completed
+│   ├── __init__.py
+│   ├── lobby.py
+│   ├── game_page.py
+│   └── components.py
+│
+├── services/                       # Phase 2 completed
+│   ├── __init__.py
+│   ├── game_service.py
+│   ├── room_manager.py
+│   └── session_manager.py
+│
+├── variants/                       # Phase 3 completed
+│   ├── __init__.py
+│   ├── base.py
+│   └── texas_holdem.py
+│
+├── logs/                           # Phase 4 pending
+│
+└── tests/                          # Phase 4 pending
+    ├── test_deck.py
+    ├── test_betting.py
+    ├── test_hand_evaluator.py
+    ├── test_game_engine.py
+    ├── test_pot_manager.py
+    └── test_sessions.py
+
+
+
+# Development Notes
+#
+# Phase 1: Code provided
+# Phase 2: Code provided
+# Phase 3: Code provided
+# Phase 4: Pending
+#
+# Testing the application:
+#   1. Open the application in two browser tabs.
+#   2. Enter Player 1's name and create a room.
+#   3. Copy the Room ID.
+#   4. Enter Player 2's name in the second tab.
+#   5. Enter the Room ID and join.
+#   6. The first hand starts automatically.
+#
+# Implementation decisions:
+#   - In-memory room and session management.
+#   - Independent thread lock for each room.
+#   - Secure random session tokens.
+#   - Stale game-state protection.
+#   - Maximum 100 rooms per server process.
+#   - Single server process.
+#   - Localhost hosting by default.
+#
+# Current limitations:
+#   - Full application has not yet been executed or tested.
+#   - Server restart clears all rooms and sessions.
+#   - Inactive rooms are not automatically removed.
+#   - Persistent game history is not implemented.
+#   - Disconnect timeouts are not implemented.
+#   - Variant abstraction is currently an engine factory.
+#   - Frontend lobby configuration labels remain hardcoded.
+#   - Intended for local testing using virtual chips.
+#
+# Next phase:
+#   - Unit testing
+#   - Integration testing
+#   - File-based logging
+#   - README.md
+#   - .gitignore    
