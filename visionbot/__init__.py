@@ -1,0 +1,1 @@
+"""Vision bot: sees the table only through screenshots of its own seat."""
